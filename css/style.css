@@ -111,16 +111,16 @@ top: 12px;
 
 .ktwp_cli_opener-panel-content {align:center;/*display:grid; grid-template-columns:auto auto; grid-column-gap:6px;*/}
 
-.ktwp_cli_opener-close-button {
-    background: none;
-    border: none;
-    font-size: 20px;
-    cursor: pointer;
-    color: #666;
+.ktwp_cli_opener-panel-header > .ktwp_cli_opener-close-button {
+	background: none;
+	border: none;
+	font-size: 24px !important;
+	cursor: pointer;
+	color: #666;
 	position: absolute;
 	/* display: block; */
-	right: 0;
-	top: 0;
+	right: 6px;
+	top: 6px;
 }
     
     
