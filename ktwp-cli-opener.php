@@ -117,7 +117,7 @@ $text_area_2 = get_option('ktwp_cli_opener_text_area_2',"TEXT_AREA_2_DEFAULT_VAL
 // Add the control panel HTML and required scripts/styles
 function ktwp_cli_opener_enqueue_assets() {
     wp_enqueue_style('ktwp_cli_opener-styles', plugins_url('css/style.css', __FILE__));
-    wp_enqueue_script('ktwp_cli_opener-script', plugins_url('js/script.js', __FILE__), array('jquery'), '1.0', true);
+    wp_enqueue_script('ktwp_cli_opener-script', plugins_url('js/script.js', __FILE__), array('jquery'), '1.0',  array('in_footer' => true,'strategy'  => 'defer'));
 }
 add_action('wp_enqueue_scripts', 'ktwp_cli_opener_enqueue_assets');
 
