@@ -70,4 +70,13 @@
             }
         }
     });
+
+let ktwpparams = new URLSearchParams(document.location.search);
+let ktwp_param = ktwpparams.get("kupietools");
+			
+if (ktwp_param=="cli")
+			{	
+console.log("param",ktwp_param)
+document.querySelector('.ktwp_cli_opener-panel').style.display="block";}
+
 })();
